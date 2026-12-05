@@ -29,7 +29,7 @@ cd <repository-folder>
 ### 2. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
+pip install ipykernel jupyter pandas numpy matplotlib seaborn scikit-learn
 ```
 
 ### 3. Add Dataset
